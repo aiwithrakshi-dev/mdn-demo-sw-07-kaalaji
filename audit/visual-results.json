@@ -1,0 +1,47 @@
+{
+  "results": [
+    {
+      "name": "landing",
+      "ok": true,
+      "ratio": 0.00004,
+      "diffPixels": 328
+    },
+    {
+      "name": "how-calls-work",
+      "ok": true,
+      "ratio": 0,
+      "diffPixels": 0
+    },
+    {
+      "name": "safety",
+      "ok": true,
+      "ratio": 0,
+      "diffPixels": 0
+    },
+    {
+      "name": "guides",
+      "ok": true,
+      "ratio": 0,
+      "diffPixels": 0
+    },
+    {
+      "name": "privacy",
+      "ok": true,
+      "ratio": 0,
+      "diffPixels": 0
+    },
+    {
+      "name": "terms",
+      "ok": true,
+      "ratio": 0,
+      "diffPixels": 0
+    },
+    {
+      "name": "sign-in",
+      "ok": true,
+      "ratio": 0,
+      "diffPixels": 0
+    }
+  ],
+  "errors": []
+}

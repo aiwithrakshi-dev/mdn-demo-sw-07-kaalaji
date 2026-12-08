@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Kannada full check-in",
+    "ok": true,
+    "outcome": "answered",
+    "steps": 8
+  },
+  {
+    "name": "Hindi full check-in",
+    "ok": true,
+    "outcome": "answered",
+    "steps": 8
+  },
+  {
+    "name": "English keypad-only check-in",
+    "ok": true,
+    "outcome": "answered",
+    "steps": 8
+  }
+]

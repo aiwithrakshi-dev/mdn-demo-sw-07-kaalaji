@@ -1,0 +1,324 @@
+[
+  {
+    "name": "family_app",
+    "path": "/app",
+    "overflow": 0,
+    "errors": [],
+    "text": "Demo workspace with fictional families. Reset the data any time in Settings. Skip to content Kaalaji Rao family Choose a parent Amma Appa Today Alerts Medicines Needs Reports Messages Today Good evening · Friday, 4 Dec"
+  },
+  {
+    "name": "family_app_alerts",
+    "path": "/app/alerts",
+    "overflow": 0,
+    "errors": [],
+    "text": "Demo workspace with fictional families. Reset the data any time in Settings. Skip to content Kaalaji Rao family Choose a parent Amma Appa Today Alerts Medicines Needs Reports Messages Alerts ALERTS What needs a person"
+  },
+  {
+    "name": "family_app_checkins",
+    "path": "/app/checkins",
+    "overflow": 0,
+    "errors": [],
+    "text": "Demo workspace with fictional families. Reset the data any time in Settings. Skip to content Kaalaji Rao family Choose a parent Amma Appa Today Alerts Medicines Needs Reports Messages Check-ins HISTORY Every morning, "
+  },
+  {
+    "name": "family_app_checkins_1244",
+    "path": "/app/checkins/1244",
+    "overflow": 0,
+    "errors": [],
+    "text": "Demo workspace with fictional families. Reset the data any time in Settings. Skip to content Kaalaji Rao family Choose a parent Amma Appa Today Alerts Medicines Needs Reports Messages Check-in All check-ins THU, 3 DEC "
+  },
+  {
+    "name": "family_app_medicines",
+    "path": "/app/medicines",
+    "overflow": 0,
+    "errors": [],
+    "text": "Demo workspace with fictional families. Reset the data any time in Settings. Skip to content Kaalaji Rao family Choose a parent Amma Appa Today Alerts Medicines Needs Reports Messages Medicines MEDICINES Reminders, no"
+  },
+  {
+    "name": "family_app_needs",
+    "path": "/app/needs",
+    "overflow": 0,
+    "errors": [],
+    "text": "Demo workspace with fictional families. Reset the data any time in Settings. Skip to content Kaalaji Rao family Choose a parent Amma Appa Today Alerts Medicines Needs Reports Messages Needs HELP AT HOME Ask for what i"
+  },
+  {
+    "name": "family_app_reports",
+    "path": "/app/reports",
+    "overflow": 0,
+    "errors": [],
+    "text": "Demo workspace with fictional families. Reset the data any time in Settings. Skip to content Kaalaji Rao family Choose a parent Amma Appa Today Alerts Medicines Needs Reports Messages Reports WEEKLY REPORTS The week, "
+  },
+  {
+    "name": "family_app_reports_41",
+    "path": "/app/reports/41",
+    "overflow": 0,
+    "errors": [],
+    "text": "Demo workspace with fictional families. Reset the data any time in Settings. Skip to content Kaalaji Rao family Choose a parent Amma Appa Today Alerts Medicines Needs Reports Messages Report All reports WEEK OF 21 NOVE"
+  },
+  {
+    "name": "family_app_messages",
+    "path": "/app/messages",
+    "overflow": 0,
+    "errors": [],
+    "text": "Demo workspace with fictional families. Reset the data any time in Settings. Skip to content Kaalaji Rao family Choose a parent Amma Appa Today Alerts Medicines Needs Reports Messages Messages MESSAGES Notes to Amma "
+  },
+  {
+    "name": "family_app_family",
+    "path": "/app/family",
+    "overflow": 0,
+    "errors": [],
+    "text": "Demo workspace with fictional families. Reset the data any time in Settings. Skip to content Kaalaji Rao family Choose a parent Amma Appa Today Alerts Medicines Needs Reports Messages Family FAMILY Who is in this circ"
+  },
+  {
+    "name": "family_app_settings",
+    "path": "/app/settings",
+    "overflow": 0,
+    "errors": [],
+    "text": "Demo workspace with fictional families. Reset the data any time in Settings. Skip to content Kaalaji Rao family Choose a parent Amma Appa Today Alerts Medicines Needs Reports Messages Settings SETTINGS Your account T"
+  },
+  {
+    "name": "family_app_about",
+    "path": "/app/about",
+    "overflow": 0,
+    "errors": [],
+    "text": "Demo workspace with fictional families. Reset the data any time in Settings. Skip to content Kaalaji Rao family Choose a parent Amma Appa Today Alerts Medicines Needs Reports Messages About ABOUT Kaalaji, ಕಾಳಜಿ “Care"
+  },
+  {
+    "name": "m_family_app",
+    "path": "/app",
+    "overflow": 0,
+    "errors": [],
+    "text": "Demo workspace with fictional families. Reset the data any time in Settings. Skip to content Kaalaji Rao family Choose a parent Amma Appa Today Good evening · Friday, 4 December Amma’s morning Hassan, Karnataka Amma"
+  },
+  {
+    "name": "m_family_app_checkins_1244",
+    "path": "/app/checkins/1244",
+    "overflow": 0,
+    "errors": [],
+    "text": "Demo workspace with fictional families. Reset the data any time in Settings. Skip to content Kaalaji Rao family Choose a parent Amma Appa Check-in All check-ins THU, 3 DEC · 9:30 AM IST Amma (Lakshmi)’s check-in Mood:"
+  },
+  {
+    "name": "m_family_app_needs",
+    "path": "/app/needs",
+    "overflow": 0,
+    "errors": [],
+    "text": "Demo workspace with fictional families. Reset the data any time in Settings. Skip to content Kaalaji Rao family Choose a parent Amma Appa Needs HELP AT HOME Ask for what is needed A coordinator reads every request, s"
+  },
+  {
+    "name": "member_app",
+    "path": "/app",
+    "overflow": 0,
+    "errors": [],
+    "text": "Demo workspace with fictional families. Reset the data any time in Settings. Skip to content Kaalaji Rao family Choose a parent Amma Appa Today Alerts Medicines Needs Reports Messages Today Good evening · Friday, 4 Dec"
+  },
+  {
+    "name": "member_console_guard",
+    "path": "/console",
+    "overflow": 0,
+    "errors": [],
+    "text": "WRONG DOOR This area is for a different role. You are signed in as Arjun Rao (family). Your own workspace is one click away. Go to my workspace Sign in as someone else Kaalaji is not an emergency or medical service. "
+  },
+  {
+    "name": "console_console",
+    "path": "/console",
+    "overflow": 0,
+    "errors": [],
+    "text": "Skip to content Kaalaji Care console Queues Families Calls Vendors Bookings Reports Activity Settings Meera Nair · coordinator Design & developed by mydesignnexus — https://www.mydesignnexus.in/ Demo workspace with fi"
+  },
+  {
+    "name": "console_console_families",
+    "path": "/console/families",
+    "overflow": 0,
+    "errors": [],
+    "text": "Skip to content Kaalaji Care console Queues Families Calls Vendors Bookings Reports Activity Settings Meera Nair · coordinator Design & developed by mydesignnexus — https://www.mydesignnexus.in/ Demo workspace with fi"
+  },
+  {
+    "name": "console_console_families_19",
+    "path": "/console/families/19",
+    "overflow": 0,
+    "errors": [],
+    "text": "Skip to content Kaalaji Care console Queues Families Calls Vendors Bookings Reports Activity Settings Meera Nair · coordinator Design & developed by mydesignnexus — https://www.mydesignnexus.in/ Demo workspace with fi"
+  },
+  {
+    "name": "console_console_seniors_21",
+    "path": "/console/seniors/21",
+    "overflow": 0,
+    "errors": [],
+    "text": "Skip to content Kaalaji Care console Queues Families Calls Vendors Bookings Reports Activity Settings Meera Nair · coordinator Design & developed by mydesignnexus — https://www.mydesignnexus.in/ Demo workspace with fi"
+  },
+  {
+    "name": "console_console_calls",
+    "path": "/console/calls",
+    "overflow": 0,
+    "errors": [],
+    "text": "Skip to content Kaalaji Care console Queues Families Calls Vendors Bookings Reports Activity Settings Meera Nair · coordinator Design & developed by mydesignnexus — https://www.mydesignnexus.in/ Demo workspace with fi"
+  },
+  {
+    "name": "console_console_vendors",
+    "path": "/console/vendors",
+    "overflow": 0,
+    "errors": [],
+    "text": "Skip to content Kaalaji Care console Queues Families Calls Vendors Bookings Reports Activity Settings Meera Nair · coordinator Design & developed by mydesignnexus — https://www.mydesignnexus.in/ Demo workspace with fi"
+  },
+  {
+    "name": "console_console_bookings",
+    "path": "/console/bookings",
+    "overflow": 0,
+    "errors": [],
+    "text": "Skip to content Kaalaji Care console Queues Families Calls Vendors Bookings Reports Activity Settings Meera Nair · coordinator Design & developed by mydesignnexus — https://www.mydesignnexus.in/ Demo workspace with fi"
+  },
+  {
+    "name": "console_console_reports",
+    "path": "/console/reports",
+    "overflow": 0,
+    "errors": [],
+    "text": "Skip to content Kaalaji Care console Queues Families Calls Vendors Bookings Reports Activity Settings Meera Nair · coordinator Design & developed by mydesignnexus — https://www.mydesignnexus.in/ Demo workspace with fi"
+  },
+  {
+    "name": "console_console_activity",
+    "path": "/console/activity",
+    "overflow": 0,
+    "errors": [],
+    "text": "Skip to content Kaalaji Care console Queues Families Calls Vendors Bookings Reports Activity Settings Meera Nair · coordinator Design & developed by mydesignnexus — https://www.mydesignnexus.in/ Demo workspace with fi"
+  },
+  {
+    "name": "console_console_settings",
+    "path": "/console/settings",
+    "overflow": 0,
+    "errors": [],
+    "text": "Skip to content Kaalaji Care console Queues Families Calls Vendors Bookings Reports Activity Settings Meera Nair · coordinator Design & developed by mydesignnexus — https://www.mydesignnexus.in/ Demo workspace with fi"
+  },
+  {
+    "name": "console_console_design-system",
+    "path": "/console/design-system",
+    "overflow": 0,
+    "errors": [],
+    "text": "Skip to content Kaalaji Care console Queues Families Calls Vendors Bookings Reports Activity Settings Meera Nair · coordinator Design & developed by mydesignnexus — https://www.mydesignnexus.in/ Demo workspace with fi"
+  },
+  {
+    "name": "console_console_about",
+    "path": "/console/about",
+    "overflow": 0,
+    "errors": [],
+    "text": "Skip to content Kaalaji Care console Queues Families Calls Vendors Bookings Reports Activity Settings Meera Nair · coordinator Design & developed by mydesignnexus — https://www.mydesignnexus.in/ Demo workspace with fi"
+  },
+  {
+    "name": "m_console_console",
+    "path": "/console",
+    "overflow": 0,
+    "errors": [],
+    "text": "Skip to content Demo workspace with fictional families. Reset the data any time in Settings. Kaalaji Sign out Queues Families Calls Vendors Bookings Reports Activity Settings COORDINATOR CONSOLE Today’s queues Alert"
+  },
+  {
+    "name": "m_console_console_families_19",
+    "path": "/console/families/19",
+    "overflow": 0,
+    "errors": [],
+    "text": "Skip to content Demo workspace with fictional families. Reset the data any time in Settings. Kaalaji Sign out Queues Families Calls Vendors Bookings Reports Activity Settings All families CARE TOGETHER Rao family Co"
+  },
+  {
+    "name": "lead_console",
+    "path": "/console",
+    "overflow": 0,
+    "errors": [],
+    "text": "Skip to content Kaalaji Care console Queues Families Calls Vendors Bookings Reports Activity Settings Suresh Kamath · coordinator lead Design & developed by mydesignnexus — https://www.mydesignnexus.in/ Demo workspace"
+  },
+  {
+    "name": "lead_settings",
+    "path": "/console/settings",
+    "overflow": 0,
+    "errors": [],
+    "text": "Skip to content Kaalaji Care console Queues Families Calls Vendors Bookings Reports Activity Settings Suresh Kamath · coordinator lead Design & developed by mydesignnexus — https://www.mydesignnexus.in/ Demo workspace"
+  },
+  {
+    "name": "vendor",
+    "path": "/vendor",
+    "overflow": 0,
+    "errors": [],
+    "text": "Demo workspace with fictional families. Reset the data any time in Settings. Kaalaji Hassan Home Nurses Hassan Home Nurses Sign out VENDOR PORTAL Hassan Home Nurses Accept a visit, decline if you cannot make it, and "
+  },
+  {
+    "name": "m_vendor",
+    "path": "/vendor",
+    "overflow": 0,
+    "errors": [],
+    "text": "Demo workspace with fictional families. Reset the data any time in Settings. Kaalaji Hassan Home Nurses Sign out VENDOR PORTAL Hassan Home Nurses Accept a visit, decline if you cannot make it, and write a short note "
+  },
+  {
+    "name": "admin_admin",
+    "path": "/admin",
+    "overflow": 0,
+    "errors": [],
+    "text": "Skip to content Kaalaji Platform admin Overview Plans Call scripts Coordinators Watermark System Kaalaji Admin · admin Design & developed by mydesignnexus — https://www.mydesignnexus.in/ Demo workspace with fictional "
+  },
+  {
+    "name": "admin_admin_plans",
+    "path": "/admin/plans",
+    "overflow": 0,
+    "errors": [],
+    "text": "Skip to content Kaalaji Platform admin Overview Plans Call scripts Coordinators Watermark System Kaalaji Admin · admin Design & developed by mydesignnexus — https://www.mydesignnexus.in/ Demo workspace with fictional "
+  },
+  {
+    "name": "admin_admin_scripts",
+    "path": "/admin/scripts",
+    "overflow": 0,
+    "errors": [],
+    "text": "Skip to content Kaalaji Platform admin Overview Plans Call scripts Coordinators Watermark System Kaalaji Admin · admin Design & developed by mydesignnexus — https://www.mydesignnexus.in/ Demo workspace with fictional "
+  },
+  {
+    "name": "admin_admin_coordinators",
+    "path": "/admin/coordinators",
+    "overflow": 0,
+    "errors": [],
+    "text": "Skip to content Kaalaji Platform admin Overview Plans Call scripts Coordinators Watermark System Kaalaji Admin · admin Design & developed by mydesignnexus — https://www.mydesignnexus.in/ Demo workspace with fictional "
+  },
+  {
+    "name": "admin_admin_watermark",
+    "path": "/admin/watermark",
+    "overflow": 0,
+    "errors": [],
+    "text": "Skip to content Kaalaji Platform admin Overview Plans Call scripts Coordinators Watermark System Kaalaji Admin · admin Design & developed by mydesignnexus — https://www.mydesignnexus.in/ Demo workspace with fictional "
+  },
+  {
+    "name": "admin_admin_system",
+    "path": "/admin/system",
+    "overflow": 0,
+    "errors": [],
+    "text": "Skip to content Kaalaji Platform admin Overview Plans Call scripts Coordinators Watermark System Kaalaji Admin · admin Design & developed by mydesignnexus — https://www.mydesignnexus.in/ Demo workspace with fictional "
+  },
+  {
+    "name": "m_public_phone_lakshmi",
+    "path": "/phone/lakshmi",
+    "overflow": 0,
+    "errors": [],
+    "text": "Skip to content Kaalaji Back to Kaalaji PHONE SIMULATOR Answer the morning call. This is a faithful simulation of the check-in script. Choose a language, press call, and reply in your own words. Try saying “I fell”, “"
+  },
+  {
+    "name": "m_public_phone_ramesh",
+    "path": "/phone/ramesh",
+    "overflow": 0,
+    "errors": [],
+    "text": "Skip to content Kaalaji Back to Kaalaji PHONE SIMULATOR Answer the morning call. This is a faithful simulation of the check-in script. Choose a language, press call, and reply in your own words. Try saying “I fell”, “"
+  },
+  {
+    "name": "m_public_signup",
+    "path": "/signup",
+    "overflow": 0,
+    "errors": [],
+    "text": "Kaalaji Back to site Start with your family Two minutes now. The first call can be tomorrow morning. Your name Email Family name This is the name you will see in the app, for example “Rao family”. Password At least "
+  },
+  {
+    "name": "m_public_forgot-password",
+    "path": "/forgot-password",
+    "overflow": 0,
+    "errors": [],
+    "text": "Kaalaji Back to site Reset your password We will create a single-use reset link for your account. Email Create a reset link Back to sign in Design & developed by mydesignnexus — https://www.mydesignnexus.in/"
+  },
+  {
+    "name": "m_public_nope",
+    "path": "/nope",
+    "overflow": 0,
+    "errors": [],
+    "text": "404 This page has gone quiet. The link may be old, or the page may have moved. Try the family app or the home page. Back to the home page Family app Kaalaji is not an emergency or medical service. In an emergency, ca"
+  }
+]

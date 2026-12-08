@@ -1,0 +1,11 @@
+{
+  "name": "Kaalaji — family care",
+  "short_name": "Kaalaji",
+  "description": "Your parents' daily check-in, medicines, alerts and local help, in your time zone.",
+  "start_url": "/app",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#FAF7F1",
+  "theme_color": "#3E6B57",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
